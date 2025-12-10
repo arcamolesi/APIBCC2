@@ -1,0 +1,8 @@
+﻿Como desativar Certificado Digital no Windows 
+
+Bash
+dotnet dev-certs https --clean
+Gerar e confiar no novo certificado:
+
+Bash
+dotnet dev-certs https --trust
